@@ -13,6 +13,7 @@
 > [!Tip] 
 > **Tip Hint Important**
 > Lorem ipsum und so weiter
+> --> kein Obsidian Symbol
 
 > [!Important] 
 > **Tip Hint Important**
