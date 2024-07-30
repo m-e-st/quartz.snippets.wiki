@@ -18,9 +18,11 @@
 > [!Question] Question Help FAQ
 > Lorem ipsum und so weiter
 
-> [!Warning] Warning Caution Attention
+> [!Warning]
+> Warning Caution Attention
 
-> [!Failure] Failure Fail Missing
+> [!Failure] 
+> Failure Fail Missing
 > Lorem ipsum und so weiter
 
 > [!Danger] Danger Error
@@ -30,7 +32,8 @@
 
 > [!Example]
 
-> [!Quote] Quote Cite
+> [!Quote] 
+> Quote Cite
 > Lorem ipsum und so weiter
 
 ---
