@@ -26,8 +26,9 @@
 > **Success Check Done**
 > *fehlt in GFM alerts*
 
-> [!Question] Question Help FAQ
-> Lorem ipsum und so weiter
+> [!Question] 
+> **Question Help FAQ**
+> *fehlt in GFM alerts*
 
 > [!Warning]
 > **Warning Caution Attention**
@@ -39,19 +40,22 @@
 > --> Obsidian Danger Farbe mit rundem Warning-Symbol
 
 > [!Failure] 
-> Failure Fail Missing
-> Lorem ipsum und so weiter
+> **Failure Fail Missing**
+> *fehlt in GFM alerts*
 
-> [!Danger] Danger Error
+> [!Danger] 
+> **Danger Error**
+> *fehlt in GFM alerts*
 
 > [!Bug]
-> Lorem ipsum und so weiter
+> *fehlt in GFM alerts*
 
 > [!Example]
+> *fehlt in GFM alerts*
 
 > [!Quote] 
-> Quote Cite
-> Lorem ipsum und so weiter
+> **Quote Cite**
+> *fehlt in GFM alerts*
 
 ---
 
