@@ -20,6 +20,7 @@
 
 > [!Warning]
 > Warning Caution Attention
+> Lorem ipsum und so weiter
 
 > [!Failure] 
 > Failure Fail Missing
