@@ -1,5 +1,6 @@
 > [!Note]
 > Lorem ipsum und so weiter
+> --> Obsidian INFO Callout
 
 > [!Abstract] 
 > Abstract Summary TLDR
