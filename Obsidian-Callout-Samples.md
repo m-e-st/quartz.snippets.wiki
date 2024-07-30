@@ -3,12 +3,14 @@
 > --> Obsidian INFO Callout
 
 > [!Abstract] 
-> Abstract Summary TLDR
+> **Abstract Summary TLDR**
+> *fehlt in GFM alerts*
 
 > [!Info]
-> Lorem ipsum und so weiter
+> *fehlt in GFM alerts*
 
 > [!Todo]
+> *fehlt in GFM alerts*
 
 > [!Tip] 
 > **Tip Hint Important**
@@ -20,7 +22,9 @@
 > Lorem ipsum und so weiter
 > --> Obsidian Example Farbe mit rechteckigem Info-Symbol
 
-> [!Success] Success Check Done
+> [!Success] 
+> **Success Check Done**
+> *fehlt in GFM alerts*
 
 > [!Question] Question Help FAQ
 > Lorem ipsum und so weiter
