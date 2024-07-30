@@ -18,7 +18,7 @@
 > [!Important] 
 > **Tip Hint Important**
 > Lorem ipsum und so weiter
-
+> --> Obsidian Example Farbe mit rechteckigem Info-Symbol
 > [!Success] Success Check Done
 
 > [!Question] Question Help FAQ
