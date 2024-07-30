@@ -1,10 +1,16 @@
 > [!Note]
 > Lorem ipsum und so weiter
 
+---
+
 > [!Abstract] Abstract Summary TLDR
+
+---
 
 > [!Info]
 > Lorem ipsum und so weiter
+
+---
 
 > [!Todo]
 
