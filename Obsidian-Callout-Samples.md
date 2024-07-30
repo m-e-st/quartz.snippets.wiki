@@ -19,6 +19,7 @@
 > **Tip Hint Important**
 > Lorem ipsum und so weiter
 > --> Obsidian Example Farbe mit rechteckigem Info-Symbol
+
 > [!Success] Success Check Done
 
 > [!Question] Question Help FAQ
@@ -31,6 +32,7 @@
 > [!Caution]
 > **Warning Caution Attention**
 > Lorem ipsum und so weiter
+> --> Obsidian Danger Farbe mit rundem Warning-Symbol
 
 > [!Failure] 
 > Failure Fail Missing
