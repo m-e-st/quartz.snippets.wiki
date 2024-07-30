@@ -13,13 +13,21 @@
 > **Tip Hint Important**
 > Lorem ipsum und so weiter
 
+> [!Important] 
+> **Tip Hint Important**
+> Lorem ipsum und so weiter
+
 > [!Success] Success Check Done
 
 > [!Question] Question Help FAQ
 > Lorem ipsum und so weiter
 
 > [!Warning]
-> Warning Caution Attention
+> **Warning Caution Attention**
+> Lorem ipsum und so weiter
+
+> [!Caution]
+> **Warning Caution Attention**
 > Lorem ipsum und so weiter
 
 > [!Failure] 
