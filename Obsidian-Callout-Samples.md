@@ -1,14 +1,16 @@
 > [!Note]
 > Lorem ipsum und so weiter
 
-> [!Abstract] Abstract Summary TLDR
+> [!Abstract] 
+> Abstract Summary TLDR
 
 > [!Info]
 > Lorem ipsum und so weiter
 
 > [!Todo]
 
-> [!Tip] Tip Hint Important
+> [!Tip] 
+> **Tip Hint Important**
 > Lorem ipsum und so weiter
 
 > [!Success] Success Check Done
